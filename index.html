@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light only">
+<title>Flow Path Trainer</title>
+<link rel="icon" href="./icons/flame.png">
+  <script type="module" crossorigin src="./assets/index-Chw5wsoZ.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DoCvWakR.css">
+</head>
+<body>
+<div id="err" role="alert"></div>
+<header>
+  <h1><img class="ic" src="./icons/flame.png" width="28" height="28" alt="">Flow Path Trainer</h1>
+  <div class="hdr-controls">
+    <label class="sel">Building <select id="bsel"></select></label>
+    <div class="seg" role="group" aria-label="View"><button id="vplan" class="on">Plan</button><button id="vsec">Section</button></div>
+    <div id="floors" class="seg" role="group" aria-label="Floor"></div>
+    <label class="chk"><input type="checkbox" id="score"> Show score</label>
+    <button id="bmode" title="Show or hide the full toolset">Advanced</button>
+  </div>
+</header>
+<main>
+  <section id="stage">
+    <div id="banner" aria-live="polite"></div>
+    <canvas id="cv" aria-label="Building flow path view"></canvas>
+    <div id="cutctl" hidden><label>Move the cut line: <b>west</b> <input id="cutx" type="range" min="0" max="52" step="1"> <b>east</b></label></div>
+    <div id="legend"></div>
+  </section>
+  <aside id="panel">
+    <nav id="tabs" role="tablist"></nav>
+    <div id="pbody"></div>
+  </aside>
+</main>
+<footer id="ctl">
+  <button id="breset" title="Reset to time 0">Reset</button>
+  <button id="bplay" class="primary">Run</button>
+  <div class="seg" id="speeds" role="group" aria-label="Speed"></div>
+  <span id="clock">0:00 / 10:00</span>
+  <input id="scrub" type="range" min="0" max="0" value="0" aria-label="Review the run">
+  <button id="blive" title="Return to live">Live</button>
+</footer>
+</body>
+</html>
